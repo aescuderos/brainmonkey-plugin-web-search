@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "buscar_web",
+  "label": "Web search",
+  "capabilities": ["http_get", "binary_chunk", "try_read_page"],
+  "definition": {
+    "name": "buscar_web",
+    "description": "Busca en internet y devuelve títulos, enlaces y fragmentos.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "consulta": {"type": "string", "description": "Consulta de búsqueda"}
+      },
+      "required": ["consulta"]
+    }
+  }
+}
